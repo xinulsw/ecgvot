@@ -1,14 +1,15 @@
 body {
-	background-color: #efefef;
+	background-color: #fafaf8;
+	color: #1C1917;
 }
 
-a { text-decoration: none; }
+a { text-decoration: none; color: #0369A1; }
 a:hover { text-decoration:underline; }
-a.dropdown-item { color: #efefef; }
-a.dropdown-item:hover { color: #efefef; background-color: transparent; }
-.dropdown-tlo { background: linear-gradient(to bottom,#316594,#6B94B4); }
+
+a.dropdown-item:hover { color: #57534E; background-color: transparent; }
+.dropdown-tlo { background: #F5F0EB; }
 .nawigacja-tlo {
-	background: linear-gradient(to bottom,#6B94B4,#316594);
+	background: #F5F0EB;
 }
 .nawigacja {
 	min-height: 80px;
@@ -16,8 +17,10 @@ a.dropdown-item:hover { color: #efefef; background-color: transparent; }
 	font-weight: bold;
 }
 .breadcrumbs-tlo {
-	background: linear-gradient(to bottom,#EDEDED,#D5D5D5);
+	background: #F5F0EB;
+	border-color: #D6D3D1;
 }
+.sidebanner { background: #F5F0EB; }
 .btn-outline-success {
     color: #fff;
     border-color: #fff;
@@ -42,8 +45,8 @@ div.list-group-item { margin-bottom: 2em }
 
 .post-date {
 	text-align: center;
-	padding: 8px 0;
-	width: 42px;
+	padding: 8px 4px;
+	width: 50px;
 	background-color: #444;
 	color: #fff;
 }
@@ -57,7 +60,6 @@ div.list-group-item { margin-bottom: 2em }
 
 post .post-date .month {
 	display: block;
-	text-transform: uppercase;
 	line-height: 14px;
 	font-size: 11px;
 	letter-spacing: 1px;
@@ -65,5 +67,8 @@ post .post-date .month {
 
 .post-title {
 	font-size:1.15rem;
-	font-weight:300; 
+	font-weight:500; 
+}
+.post-title a {
+	color: #57534E;
 }

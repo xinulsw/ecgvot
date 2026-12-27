@@ -12,6 +12,7 @@ if (strcmp($item->slug, 'materialy') == 0) { ?>
     <li><a class="dropdown-item" href="/ecg/grafika-rastrowa">Grafika rastrowa</a></li>
     <li><a class="dropdown-item" href="/ecg/grafika-wektorowa">Grafika wektorowa</a></li>
     <li><a class="dropdown-item" href="/ecg/grafika-3D">Grafika 3D</a></li>
+	  <li><a class="dropdown-item" href="/ecg/algorytmy">Algorytmy</a></li>
     <li><a class="dropdown-item" href="/ecg/materialy">Wszystkie</a></li>
    </ul>
 </li>

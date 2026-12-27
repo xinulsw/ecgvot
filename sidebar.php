@@ -8,6 +8,6 @@
 *****************************************************/
 ?>
       <?php getParent(); ?>
-      <div class="alert alert-primary fw-bold">Na skróty</div>
+      <div class="alert fw-bold sidebanner">Na skróty</div>
       <div><?php get_component('sidebar');  ?></div>
       </div>

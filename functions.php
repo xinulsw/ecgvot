@@ -111,8 +111,10 @@ function getParent() {
 			<li><a href="https://lo1.sandomierz.pl/ecg/grafika-rastrowa">Grafika rastrowa »»»</a></li>
 			<li><a href="https://lo1.sandomierz.pl/ecg/grafika-wektorowa">Grafika wektorowa »»»</a></li>
 			<li><a href="https://lo1.sandomierz.pl/ecg/grafika-3D">Grafika 3D »»»</a></li>
+			<li><a href="https://lo1.sandomierz.pl/ecg/algorytmy">Algorytmy »»»</a></li>
 		</ul></div>';
-		echo '<div class="alert alert-primary font-weight-bold">Ostatnio zaktualizowane</div>';
+		echo '<div class="alert alert-primary fw-bold"><a href="https://lo1.sandomierz.pl/ecg/pso-informatyka">Zasady pracy i oceniania »»»</a></div>';
+		echo '<div class="alert fw-bold sidebanner">Zaktualizowane</div>';
 		echo '<div>'.show_lastUpdate($ile_lastUpdate).'</div>';
 	} else if (!empty($parent)) { // podstrona strony poziomu głównego
 		// echo 'Parent: '.$parent;
@@ -145,7 +147,7 @@ $miesiace = array(
 	'07' => array('lip', 'lipiec', 'lipca'),
 	'08' => array('sie', 'sierpień', 'sierpnia'),
 	'09' => array('wrz', 'wrzesień', 'września'),
-	'10' => array('paź', 'październik', 'paźdiernika'),
+	'10' => array('paź', 'październik', 'października'),
 	'11' => array('lis', 'listopad', 'listopada'),
 	'12' => array('gru', 'grudzień', 'grudnia')
 );

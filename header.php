@@ -29,10 +29,10 @@
             <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
         <![endif]-->
  <header>
-  <div class="container-fluid nawigacja-tlo">
+  <div class="container-fluid bg-dark">
     <div class="container">
 
-    <nav class="navbar navbar-expand-md navbar-dark">
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
     <a class="navbar-brand" href="<?php get_site_url();?>"><?php get_site_name(); ?></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -53,7 +53,7 @@
 
   <div class="container-fluid">
     <div class="container">
-      <nav class="breadcrumb p-2 breadcrumbs-tlo">
+      <nav class="breadcrumb p-2 alert breadcrumbs-tlo">
         <a class="breadcrumb-item" href="<?php get_site_url();?>">eCG</a>
         <!-- <a href="<?php echo find_url('index',null); ?>">Strona główna</a> -->
         <?php
