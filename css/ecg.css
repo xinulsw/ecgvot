@@ -5,20 +5,16 @@ body {
 
 a { text-decoration: none; color: #0369A1; }
 a:hover { text-decoration:underline; }
-
 a.dropdown-item:hover { color: #57534E; background-color: transparent; }
 .dropdown-tlo { background: #F5F0EB; }
-.nawigacja-tlo {
+
+.bg_secondary { background-color: #F5F0EB; }
+.br_color { border-color: #D6D3D1; }
+
+.breadcrumbs {
 	background: #F5F0EB;
-}
-.nawigacja {
-	min-height: 80px;
-	font-size: 1.2rem;
-	font-weight: bold;
-}
-.breadcrumbs-tlo {
-	background: #F5F0EB;
-	border-color: #D6D3D1;
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
 }
 .sidebanner { background: #F5F0EB; }
 .btn-outline-success {
@@ -29,11 +25,7 @@ a.dropdown-item:hover { color: #57534E; background-color: transparent; }
 .nm_post_image { width: 20%;  float: left; }
 .nm_post_content { width: 80%; }
 div.list-group-item { margin-bottom: 2em }
-
-.post-row {
-	min-height: 150px;
-}
-
+.post-row { min-height: 150px; }
 .left-meta-post {
 	float: left;
 	text-align: center;
@@ -42,7 +34,6 @@ div.list-group-item { margin-bottom: 2em }
 	border-radius: 3px;
 	overflow: hidden;
 }
-
 .post-date {
 	text-align: center;
 	padding: 8px 4px;
@@ -50,25 +41,31 @@ div.list-group-item { margin-bottom: 2em }
 	background-color: #444;
 	color: #fff;
 }
-
 .post-date .day {
 	font-size: 20px;
 	font-weight: 600;
 	display: block;
 	letter-spacing: 1px;
+	background-color: #C2410C;
+	border-radius: 3px;
 }
-
 post .post-date .month {
 	display: block;
 	line-height: 14px;
 	font-size: 11px;
 	letter-spacing: 1px;
 }
+.post-title { font-size:1.15rem; font-weight:500; }
+.post-title a { color: #57534E; }
 
-.post-title {
-	font-size:1.15rem;
-	font-weight:500; 
+.search-results-paging {
+	display: flex;
+	justify-content: center;
+	padding: 0.4rem;
+	background-color: #F5F0EB;
+	border-color: #D6D3D1;
+	border-radius: 3px;
 }
-.post-title a {
-	color: #57534E;
+.search-results-paging span {
+	margin: 0.2rem;
 }
