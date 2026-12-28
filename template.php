@@ -13,7 +13,7 @@
   <div class="row">
     <div class="col-md-8">
 
-    <div class="blog-header">
+    <div class="d-flex justify-content-center blog-header">
         <h1><?php get_page_title(); ?></h1>
     </div>
 

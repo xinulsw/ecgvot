@@ -53,7 +53,7 @@
 
   <div class="container-fluid">
     <div class="container">
-      <nav class="breadcrumb p-2 alert breadcrumbs-tlo">
+      <nav class="breadcrumb p-2 alert breadcrumbs bg_secondary br_color">
         <a class="breadcrumb-item" href="<?php get_site_url();?>">eCG</a>
         <!-- <a href="<?php echo find_url('index',null); ?>">Strona główna</a> -->
         <?php

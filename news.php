@@ -13,12 +13,11 @@
   <div class="row">
     <div class="col-md-8">
 
-      <div class="blog-header">
-          <h1><?php get_page_title(); ?></h1>
-          <p class="lead">Materiały edukacyjne z informatyki</p>
+      <div class="my-2 blog-header">
+          <h1 class="text-center"><?php get_page_title(); ?></h1>
       </div>
       
-      <div class="row">
+      <div class="mt-4 row">
 <?php
 $addTags='';
 if (isset($_GET['addTags'])) {

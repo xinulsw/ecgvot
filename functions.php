@@ -80,61 +80,10 @@ function show_lastUpdate($ile) {
 	foreach ($tb as $l => $t) {
 		echo '<li><a href="';
 		get_site_url();
-		echo '?id='.$t[1].'">'.$t[2].'</a>&nbsp;['.$t[0].']</li>';
+		echo '?id='.$t[1].'">'.$t[2].'</a>&nbsp;('.substr($t[0], 0, 10).')</li>';
 		if (--$ile == 0) break;
 	}
 	echo '</ul>';
-}
-
-function getParent() {
-	$ile_lastUpdate = 3;
-
-	$slug = return_page_slug();
-	if ($slug == '404') {
-		echo '<a href=".">Strona główna</a>';
-		return false;
-	}
-
-	$stronaGlowna = false;
-	$pdata=menu_data($slug);
-	$parent = $pdata['parent_slug'];
-	$level = get_menu_level($pdata, 0);
-	// echo "Poziom: ".$level;
-	$ppdata = '';
-
-	if (strcmp($slug, 'index') == 0) { // strona główna
-		echo '<div class="alert alert-primary"><p class="fw-bold">Materiały</p>
-		<ul>
-			<li><a href="https://lo1.sandomierz.pl/ecg/edytor-tekstu">Edytor tekstu »»»</a></li>
-			<li><a href="https://lo1.sandomierz.pl/ecg/arkusz-kalkulacyjny">Arkusz kalkulacyjny »»»</a></li>
-			<li><a href="https://lo1.sandomierz.pl/ecg/bazy-danych">Baza danych »»»</a></li>
-			<li><a href="https://lo1.sandomierz.pl/ecg/grafika-rastrowa">Grafika rastrowa »»»</a></li>
-			<li><a href="https://lo1.sandomierz.pl/ecg/grafika-wektorowa">Grafika wektorowa »»»</a></li>
-			<li><a href="https://lo1.sandomierz.pl/ecg/grafika-3D">Grafika 3D »»»</a></li>
-			<li><a href="https://lo1.sandomierz.pl/ecg/algorytmy">Algorytmy »»»</a></li>
-		</ul></div>';
-		echo '<div class="alert alert-primary fw-bold"><a href="https://lo1.sandomierz.pl/ecg/pso-informatyka">Zasady pracy i oceniania »»»</a></div>';
-		echo '<div class="alert fw-bold sidebanner">Zaktualizowane</div>';
-		echo '<div>'.show_lastUpdate($ile_lastUpdate).'</div>';
-	} else if (!empty($parent)) { // podstrona strony poziomu głównego
-		// echo 'Parent: '.$parent;
-		$ppdata=menu_data($parent); // dane rodzica
-		// print_r($ppdata);
-		echo '<div class="alert alert-primary fw-bold">'.$ppdata['menu_text'].'</div>';
-
-		//$parent='<a href="'.$pdata['parent_slug'].'">'.$ppdata['menu_text'].'</a>';
-
-		// else $parent=$pdata['menu_text'];
-		$podmenu = return_i18n_menu_data($slug, 1, 1, $show=I18N_FILTER_MENU | I18N_FILTER_CURRENT | I18N_OUTPUT_MENU);
-        //print_r(menu_data(return_page_slug()));
-        if (!empty($podmenu)) {
-        	echo '<div><ul>';
-        	foreach ($podmenu as $k => $v) {
-        		echo_menu_item($v);
-        	}
-        	echo '</ul></div>';
-		}
-	}
 }
 
 $miesiace = array(
